@@ -1,9 +1,9 @@
 class Taarof < Formula
   desc "Shares one Mac between the tests and builds of several coding agents"
   homepage "https://github.com/47vigen/taarof"
-  url "https://github.com/47vigen/taarof/releases/download/v0.1.0/taarof-0.1.0-macos-arm64.tar.gz"
-  version "0.1.0"
-  sha256 "62e21371c667b32fe454e5607d1ecb44032415876670cb00c8d5662695c68d72"
+  url "https://github.com/47vigen/taarof/releases/download/v0.2.0/taarof-0.2.0-macos-arm64.tar.gz"
+  version "0.2.0"
+  sha256 "e3bf6d3a6788dea6bb75aeb1a6727f17f3da68569c45f7a59dc071ff359874b6"
   license "Apache-2.0"
 
   depends_on arch: :arm64
